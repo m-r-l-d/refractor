@@ -1,0 +1,17 @@
+# Images other than the preview gif
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tif
+*.tiff
+*.webp
+!preview.gif
+
+# Original / final image archives
+originals/
+finals/
+
+# these stupid things
+.DS_Store
